@@ -1,0 +1,24 @@
+# Visual Studio / ASP.NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# NuGet Packages
+packages/
+*.nupkg
+
+# Logs & temp files
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
